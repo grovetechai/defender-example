@@ -1,0 +1,11 @@
+# Replit configuration for one-click import from /defender on grovetechai.com.
+run = "npm install && npm run dev"
+entrypoint = "server.ts"
+modules = ["nodejs-20"]
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "npm install && npm run start"]
+deploymentTarget = "autoscale"
