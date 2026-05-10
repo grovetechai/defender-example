@@ -58,3 +58,9 @@ app.use("/api", d.ai());     // prompt-injection / token-bomb input guard
 ```
 
 That's it. See [`server.ts`](./server.ts) for the full ~50-line example.
+
+## Defender
+
+Tento projekt používá [Grovetech AI Defender](https://grovetechai.com/defender)
+pro runtime ochranu (web layer + AI layer). Klíč nastavte v env proměnné
+`DEFENDER_API_KEY` (Replit Secrets / GitHub Secrets — nikdy ne ve zdrojácích).
